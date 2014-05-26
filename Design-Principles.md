@@ -1,4 +1,4 @@
-# design principles to be iai
+# The iai design principles
 
 ## Principles of design principles (READ)
 
