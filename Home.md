@@ -1,10 +1,15 @@
 # iai
 
-> **Don't reinvent the wheel**
->
-> Here I must clarify wat is iai and what it is for.
->
-> Remember: don't be a framework
+> iai is a general purpose solution to automate the software development process
+> of web based applications, dramatically reducing the time needed to succesfully
+> deliver ready-to-use features.
+
+iai is being developed with a meditated design, built upon the experience and
+knowledge of the software development community, implemented with the most modern
+technologies possible.
+
+Handcrafted from scratch by a crazy human with limitless imagination, that will
+never learn the art and science of programming and will enjoy it forever. 
 
 ## Philosophy behind the *iai* term
 
