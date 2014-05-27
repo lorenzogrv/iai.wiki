@@ -8,7 +8,7 @@ the design principles.
 > A good design principle should help generate ideas and enable you to
 > think through design implications
 >
-> *[Rebecca J. Wirfs-Brock], [Principles in Practice] (2009)*
+> *[Rebecca J. Wirfs-Brock], [Principles in Practice] - (2009)*
 
 [Principles in Practice]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
 
@@ -23,7 +23,7 @@ from years of research by the sofware development community.
 Do a granular research and **don't put just a link**, principles must be
 reasoned. That said, links to historically relevant articles are a must for
 future awareness. Condense the basics while providing references to deep
-into the concepts is the key to introduce the system.
+into the concepts, avoid unnecessarily long definitions.
 
 ### 1.3. Availability to improve continuously
 
@@ -57,7 +57,7 @@ assumes every language implements classes by itself. Alternatively, the
 *class* concept  may be used as it is the de-facto standard, but apply it as
 being semantically equivalent to **builder**.
 
-### 2.1. The five principles of builder design (SOLID)
+### 2.1. The five principles of objects design (SOLID)
 
 These principles govern the *micro-structure* of object-oriented
 applications. That's the structure of software entities, or objects.
@@ -89,15 +89,12 @@ The following statement can be used as a [rule of thumb]:
 >
 > *Robert Cecil Martin aka. [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1/edit?hl=en)
 
-or
+[Rebecca J. Wirfs-Brock]: http://wirfs-brock.com/blog
 
 > Extending an object ~~a class~~ shouldn’t require modifying that object
 > ~~class~~.
 >
-> *[Rebecca J. Wirfs-Brock]*, referencing uncle Bob's statement on
-> [this article](http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf)
-
-[Rebecca J. Wirfs-Brock]: http://wirfs-brock.com/blog
+> *[Rebecca J. Wirfs-Brock], [Principles in Practice] - (2009)*
 
 A simple [rule of thumb] to detect violations of this principle:
 
@@ -128,7 +125,7 @@ principle in practice (from [this article](https://docs.google.com/file/d/0BwhCY
 > be able to use objects derived from those base objects ~~classes~~
 > without knowing it.
 
-#### 2.1.5. The interface segregation principle
+#### 2.1.4. The interface segregation principle
 
 > Clients should not be forced to depend upon interfaces that they do not
 > use.
@@ -149,9 +146,6 @@ That's, objects should not inherit properties that will never been used.
 
 The open-closed principle and the liskov substitution principle have some
 structural implications that may lead to a [dependency hell].
-
-[dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
-
 This principle is a powerfull tool to avoid software entities having one or
 all of the following traits, that are symptoms of *[dependency hell]* (thus
 a bad design):
@@ -161,6 +155,8 @@ a bad design):
   2. When a change is made, unexpected parts of the system break. (Fragility)
   3. It is hard to reuse in another application because it cannot be
      disentangled from the current application. (Inmobility)
+
+[dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 
 ### 2.2. The six principles about package design
 
