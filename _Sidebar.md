@@ -1,5 +1,7 @@
 [Home](https://github.com/laconbass/iai/wiki)
 
-[Design Principles](https://github.com/laconbass/iai/wiki/Design-Principles)
+[Life Cycle](Life-Cycle)
+- [Design Principles](Design-Principles)
+- [Goals](Goals)
 
-[Contributors](https://github.com/laconbass/iai/wiki/Contrib)
+[Contributors](Contrib)
