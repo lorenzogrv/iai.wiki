@@ -66,7 +66,7 @@ applications. That's the structure of software entities, or objects.
 
 > ~~A class~~ Objects should have one, and only one, reason to change.
 >
-> *Robert Cecil Martin aka. [uncle Bob]*, on [this article](https://docs.google.com/open?id=0ByOwmqah_nuGNHEtcU5OekdDMkk)
+> *Robert Cecil Martin aka [uncle Bob]*, on [this article](https://docs.google.com/open?id=0ByOwmqah_nuGNHEtcU5OekdDMkk)
 
 Even the *[xtreme experts]* [questioned this principle], but the conclusion
 is: if it's [applied correctly], it produces *less coupled* objects.
@@ -87,7 +87,7 @@ The following statement can be used as a [rule of thumb]:
 > Software entities should be open for extension, but closed for
 > modification.
 >
-> *Robert Cecil Martin aka. [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1/edit?hl=en)
+> *Robert Cecil Martin aka [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1/edit?hl=en)
 
 [Rebecca J. Wirfs-Brock]: http://wirfs-brock.com/blog
 
@@ -104,6 +104,8 @@ A simple [rule of thumb] to detect violations of this principle:
 When that happens, that program exhibits the undesirable attributes that
 we have come to associate with “bad” design. The program becomes fragile,
 rigid, unpredictable and unreusable.
+
+Note that 100% closure is not attainable, closure must be strategic.
 
 #### 2.1.3. The Liskov substitution principle
 
@@ -130,7 +132,7 @@ principle in practice (from [this article](https://docs.google.com/file/d/0BwhCY
 > Clients should not be forced to depend upon interfaces that they do not
 > use.
 >
-> *Robert Cecil Martin aka. [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgOTViYjJhYzMtMzYxMC00MzFjLWJjMzYtOGJiMDc5N2JkYmJi/edit?hl=en)
+> *Robert Cecil Martin aka [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgOTViYjJhYzMtMzYxMC00MzFjLWJjMzYtOGJiMDc5N2JkYmJi/edit?hl=en)
 
 That's, objects should not inherit properties that will never been used.
 
@@ -142,7 +144,7 @@ That's, objects should not inherit properties that will never been used.
 > B. Abstractions should not depend upon details. Details should depend upon
 > abstractions.
 >
-> *Robert Cecil Martin aka. [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgMjdlMWIzNGUtZTQ0NC00ZjQ5LTkwYzQtZjRhMDRlNTQ3ZGMz/edit?hl=en)
+> *Robert Cecil Martin aka [uncle Bob]*, on [this article](https://docs.google.com/file/d/0BwhCYaYDn8EgMjdlMWIzNGUtZTQ0NC00ZjQ5LTkwYzQtZjRhMDRlNTQ3ZGMz/edit?hl=en)
 
 The open-closed principle and the liskov substitution principle have some
 structural implications that may lead to a [dependency hell].
@@ -161,28 +163,162 @@ a bad design):
 ### 2.2. The six principles about package design
 
 These principles govern the *macro structure* of **large** object-oriented
-applications.
+applications. That's, the structure of packages that will be released
+independently.
 
 ### 2.2.1. Package cohesion
 
-This principles tell us what to put inside packages
+This principles tell us what to put inside packages.
 
-|   |              Name                     |                     Statement                         |
-|:-:|---------------------------------------|-------------------------------------------------------|
-|REP|The Release Reuse Equivalency Principle| The granule of reuse is the granule of release.       |
-|CCP|The Common Closure Principle           | Builders that change together are packaged together.  |
-|CRP|The Common Reuse Principle             | Builders that are used together are packaged together.|
+#### 2.2.1.1 The Reuse/Release Equivalency Principle
+
+> The granule of reuse is the granule of release. Only components that are
+> released through a tracking system can be effectively reused. This granule
+> is the package.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Granularity]*
+
+[Granularity]: https://docs.google.com/file/d/0BwhCYaYDn8EgOGM2ZGFhNmYtNmE4ZS00OGY5LWFkZTYtMjE0ZGNjODQ0MjEx/edit?hl=en
+
+That's, code that is not released independently, can't be reused.
+To reuse packages, only a link with their tracking system is need, thus
+allowing us to choose when to upgrade to a new release if there is any.
+
+#### 2.2.1.2 The Common Closure Principle
+
+> The objects in a package should be closed together against the same kinds
+> of changes. A change that affects a package affects all the objects in
+> that package.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Granularity]*
+
+More important that reusability, is maintainability. If the code of an
+application must change, we would rather see the changes focused into a
+single package rather than have to dig through a whole bunch of packages
+and change them all.
+
+This principle amplifies the open-closed principle by grouping together
+objects which cannot be closed against certain types of changes.
+
+Designs should attempt to gather together in one place all the objects that
+are likely to change for the same reasons. That way, when a change in
+requirements comes along, that change has a good chance of being restricted
+to a minimal number of packages.
+
+#### 2.2.1.3 The Common Reuse Principle
+
+> The objects in a package are reused together. If your reuse one of the
+> objects in a package, you reuse them all.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Granularity]*
+
+This principle helps us to decide which objects should be placed into a
+package. It's ideal that when a package depends upon another, depends upon
+every object in the latter. Otherwise the former will be redistributing
+more than is necessary, and wasting lots of effort.
 
 ### 2.2.2. Loose coupling
 
 This principles refer to the couplings between packages, and provide metrics
 that evaluate the package structure of a system to determine its quality.
 
-|   |              Name                  |                     Statement                        |
-|:-:|------------------------------------|------------------------------------------------------|
-|ADP| The Acyclic Dependencies Principle | The dependency graph of packages must have no cycles.|
-|SDP| The Stable Dependencies Principle  | Depend in the direction of stability.                |
-|SAP| The Stable Abstractions Principle  | Abstractness increases with stability.               |
+#### 2.2.2.1 The Acyclic Dependencies Principle
+
+> The dependency structure between packages must be a Directed Acyclic Graph
+> ([DAG]). That is, there must be no cycles in the dependency structure.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Granularity]*
+
+[DAG]: http://en.wikipedia.org/wiki/Directed_acyclic_graph
+
+That's, the overall package structure must be formed by a collection of
+vertices (packages) and directed edges (relations between packages), each
+edge connecting one vertex to another, such that there is no way to start
+at some vertex *v* and follow a sequence of edges that eventually loops
+back to *v* again.
+
+When a cycle is found, it must be broken. This can be accomplished by
+applying the dependency inversion principle or by adding another package
+*in the middle*. Such cycles make it very difficult to isolate modules thus
+unit testing and releasing become very difficult and error prone.
+
+#### 2.2.2.2 The Stable Dependencies Principle
+
+> The dependencies between packages in a design should be in the direction
+> of the stability of the packages. A package should only depend upon
+> packages that are more stable that it is.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Stability]*
+
+[Stability]: https://docs.google.com/file/d/0BwhCYaYDn8EgZjI3OTU4ZTAtYmM4Mi00MWMyLTgxN2YtMzk5YTY1NTViNTBh/edit?hl=en
+
+Designs cannot be completely static. Some volatility is neccessary if the
+design is to be maintained. Conforming to the Common Closure Principle,
+packages are sensitive to certain kinds of changes. That's, they are
+designed to be volatile, expecting them to change.
+
+Conforming to this principle, we must ensure that modules that are designed
+to be stable (harder to change) do not depend upon by modules that are
+less stable (easyer to change) than they are. Otherwise, the *instable*
+packages will be difficult to change in practice.
+
+**Measuring the _positional stability_ of a package**
+
+- *Ca* - Afferent Couplings: The number of objects outside the package that
+  depend upon objects within the package.
+- *Ce* - Efferent Couplings: The number of objects inside the package that
+  depend upon objects outside this package.
+- *I* - Instability: *I = (Ce / (Ca+Ce))* This metric has the range *[0,1]*.
+
+The Ca and Ce metrics are calculated by counting the number of objects
+*outside* the package in question that have dependencies with the objects
+*inside* the package in question.
+
+- When a package has *I=1* it's maximally instable, so it is *irresponsible
+  and dependent*.
+- When a package has *I=0* it's maximally stable, so it is *responsible and
+independent*.
+
+According to the stable dependencies principle, a package *A* should depend
+on package *B* only if *A<sub>I</sub> > B<sub>I</sub>* .
+
+
+#### 2.2.2.3 The Stable Abstractions Principle
+
+> Packages that are maximally stable should be maximally abstract. Instable
+> packages should be concrete. The abstraction of a package should be in
+> proportion to its stability.
+>
+> *Robert Cecil Martin aka [uncle Bob], [Stability]*
+
+This principle sets up a relationship between stability and abstractness.
+A stable package should also be abstract so that its stability does not
+prevent it from being extended, but prevents it from being modified.
+
+That's why **high-level implementations should never be placed into
+maximally stable packages** ( _I=0_ ), because they are not flexible enough
+to withstand changes on the design if they are needed.
+
+**Measuring the _abstractness_ of a package**
+
+  _A = abstractObjects / totalObjects_
+
+Note that **an abstract object is any object that has at least one pure
+virtual function**.
+
+As stated by [uncle Bob]:
+
+> This is not a perfect metric. It presumes that a ~~class~~ with 20 concrete
+> functions and one pure virtual function should be counted the same as a
+> ~~class~~ with nothing but pure virtual functions. However, I have found no
+> good way to characterize the abstractness of a class based upon a ratio of
+> virtual to non-virtual functions. Also, the fact that a single pure virtual
+> function exists is very significant. Imperfect though is, I have had good
+> results with this metric.
+
+Refer to its paper *[Stability]* for the concept of *Main Sequence*, the
+relationship between istability (I) and abstractness (A).
+
 
 ## 3.
 
