@@ -25,3 +25,13 @@ Single Responsibility Principle ([SRP]).
 
 [Rebecca J. Wirfs-Brock]: http://wirfs-brock.com/blog
 [SRP]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
+
+### [Barbara Liskov]
+
+I met with her work while researching about the *[Liskov Substitution Principle]*. [Her
+career] is impresive, as her theorys on data abstraction.
+
+
+[Her career]: http://amturing.acm.org/award_winners/liskov_1108679.cfm
+[Barbara Liskov]: http://en.wikipedia.org/wiki/Barbara_Liskov
+[Liskov Substitution Principle]: http://en.wikipedia.org/wiki/Liskov_substitution_principle
