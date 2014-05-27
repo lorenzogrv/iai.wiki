@@ -5,6 +5,13 @@
 Keep in mind the foundation and goals of design principles for defining
 the design principles.
 
+> A good design principle should help generate ideas and enable you to
+> think through design implications
+>
+> *[Rebecca J. Wirfs-Brock], [Principles in Practice] (2009)*
+
+[Principles in Practice]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
+
 ### 1.1. Research and rely on the software community experience
 
 Be aware of the principles that are the foundation of the disciplines that
