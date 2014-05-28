@@ -346,5 +346,16 @@ This often happens because of the [NIH syndrome]. Both concepts will play
 an important role when choosing the technologies to build *iai* upon, bad
 decisions in this way may cause long delays for releasing usable software.
 
-### 3.2. 
+### 3.2. Don't trust self-proclaimed gurus
+
+> No individual has the absolute knowledge about something, the whole
+> community has the absolute knowledge about anything.
+>
+> *[@laconbass], on [this thread](https://github.com/laconbass/iai/issues/1#issuecomment-44346366)*
+
+[@laconbass]: http://lorenzogrv.com
+
+Don't adopt assertions from individuals if there is an argued discussion on
+the community about that assertions being possible fallacies. Trust
+assertions when community support them widely.
 
