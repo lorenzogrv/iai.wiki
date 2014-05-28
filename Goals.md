@@ -15,8 +15,19 @@ goals, will come later.
 
 ### As fast as say iai
 
-Developing with iai should be as fast as saying the word, once developers
+Developing with *iai* should be as fast as saying the word, once developers
 dived through the learning curve.
+
+### Agile approach
+
+*iai* should maximize the reusability of every project's code, even between
+projects, while minimizing the impact of changes on any package or component.
+
+### Methodology driven
+
+The process chosen to manage the life cycle should be ¿customizable?
+
+> The above sentence must be improved, does not say what i actually mean
 
 
 ## Technical goals
