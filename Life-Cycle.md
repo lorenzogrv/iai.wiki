@@ -29,7 +29,10 @@ until the 1.0.0 release.
 
 ### Overall Analysis
 
-Currently working on this. [See here](https://github.com/laconbass/iai/wiki/Overall-Analysis) the document
+Currently working on this. See the [overall analysis] document and the self-discussion on [#4].
+
+[overall analysis]: https://github.com/laconbass/iai/wiki/Overall-Analysis
+[#4]: https://github.com/laconbass/iai/issues/4
 
 ### The choice of the programming language
 
