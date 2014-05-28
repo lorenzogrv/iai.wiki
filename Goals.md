@@ -25,9 +25,9 @@ projects, while minimizing the impact of changes on any package or component.
 
 ### Methodology driven
 
-The process chosen to manage the life cycle should be ¿customizable?
-
-> The above sentence must be improved, does not say what i actually mean
+*iai* should be behave in concordance to the development methodology chosen to
+manage the life cycle of the project, whatever methodology, naturally
+behaving like the developer working process.
 
 
 ## Technical goals
@@ -44,21 +44,27 @@ the industry de-facto standards rather that a wrapper for them.
 *iai* should not assume a project structure, it should be a tool to discover -
 or create - and arrange that structure *on the fly*.
 
+### Scalable and distributable
+
+*iai* should produce scalable applications consisting in a set of easy
+redistributable components, allowing to scale up the infrastructure as the
+project growths.
+
 ### Minimalistic and lightweight
 
-The iai main package should only provide the features that developer needs,
+The *iai* main package should only provide the features that developer needs,
 and never provide features that *"overkill"* application requeriments.
 
 ### Standards compliant
 
 When a standard specification exists on any field that iai works with, and
-that standard it's known to be well-suited for its purpose, iai should be
+that standard it's known to be well-suited for its purpose, *iai* should be
 based on it. Even when a standard specification is being drafted, and it's
 known to will be well-suited for its purpose, *iai* should be based on it.
 
 ## Code style goals
 
-> How *iai* should look when reading its code.
+> How *iai* should look when reading its code, or the code produced with it.
 >
 > The following has more to be with how the code is written that with what
 > it actually does. Coding style play a fundamental role when communicating
@@ -74,6 +80,5 @@ flow, difficulting its read.
 
 ### The callback ~~hell~~ heaven
 
-
-
-
+*iai* should aid on managing the asynchronous code flow towards towards
+expressiveness and and readability.
