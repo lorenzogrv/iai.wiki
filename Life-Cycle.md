@@ -36,10 +36,11 @@ Currently working on this. See the [overall analysis] document and the self-disc
 
 ### The choice of the programming language
 
-Not started yet. Well this is not really correct, but let's [follow an order]
-and don't put the cart before the horse.
+Not started yet. Well this is not really correct, but let's [follow an order] and don't put the cart before the horse.
 
 [follow an order]: http://en.wikipedia.org/wiki/Best_Coding_Practices
+
+·
 
 ### Definition of the code conventions and style guide
 
