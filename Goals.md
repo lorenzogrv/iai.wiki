@@ -42,7 +42,7 @@ the industry de-facto standards rather that a wrapper for them.
 ### Structure independent
 
 *iai* should not assume a project structure, it should be a tool to discover -
-or create - and arrange that structure.
+or create - and arrange that structure *on the fly*.
 
 ### Minimalistic and lightweight
 
