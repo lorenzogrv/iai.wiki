@@ -13,21 +13,26 @@ goals, will come later.
 > What *iai* should contribute to the development life-cycle of any
 > application.
 
-### As fast as say iai
+### *As fast as say iai*
 
 Developing with *iai* should be as fast as saying the word, once developers
 dived through the learning curve.
 
-### Agile approach
+### Agile, aka *adaptability to changes*
 
 *iai* should maximize the reusability of every project's code, even between
 projects, while minimizing the impact of changes on any package or component.
 
 ### Methodology driven
 
-*iai* should be behave in concordance to the development methodology chosen to
-manage the life cycle of the project, whatever methodology, naturally
-behaving like the developer working process.
+*iai* should behave in concordance to the development methodology chosen to
+manage the life cycle of the project, whatever methodology, behaving naturally
+to the developing process.
+
+### Ease continuity practices
+
+*iai* should ease the continuity practices - integration, delivery, and
+deployment - through automated processes.
 
 
 ## Technical goals
@@ -71,14 +76,21 @@ known to will be well-suited for its purpose, *iai* should be based on it.
 > between developers (even between a developer and himself), so a clean code
 > style is a must to succeed.
 
-### Fluid aka *write less, do more*
+### Natural
 
-Chainable apis are beautiful to read. Strongly inspired by the jQuery's
-*"write less, do more"*, the api must be designed to be expresive and not
-verbose. Caution with chainable apis that in practice hide the code natural
-flow, difficulting its read.
+The *iai* api should be expresive and not verbose.
 
-### The callback ~~hell~~ heaven
+### Simple
 
-*iai* should aid on managing the asynchronous code flow towards towards
-expressiveness and and readability.
+> Towards the callback ~~hell~~ heaven
+
+*iai* should aid on managing the code flow, specially on complex flows
+like the asynchronous environment.
+
+### Fluid
+
+> Strongly inspired by the jQuery's *"write less, do more"*
+
+Chainable apis are beautiful to read. The code flows through the chain
+like saying *1, 2, 3... iai*. Caution with chainable apis that in
+practice hide the code natural flow, difficulting its read.
