@@ -320,10 +320,31 @@ Refer to its paper *[Stability]* for the concept of *Main Sequence*, the
 relationship between istability (I) and abstractness (A).
 
 
-## 3.
+## 3. Avoid known blunders
 
-## Definitions
+There are lots of known practices, some really old and some not so, that are
+identified as bad practices (aka [Anti Patterns]).
 
-> note about builders etc here?
+[Anti Patterns]: http://c2.com/cgi/wiki?AntiPattern
+[lots of them]: http://c2.com/cgi/wiki?AntiPatternsCatalog
 
+There are [lots of them], but some are specially important to keep in mind
+while designing. This section holds principles to avoid them.
+
+### 3.1. Don't reinvent the wheel
+
+[reinventing the wheel]: http://c2.com/cgi/wiki?ReinventingTheWheel
+[NIH syndrome]: http://c2.com/cgi/wiki?NotInventedHere
+
+It's a common mistake *[reinventing the wheel]*, as a kind of redundant
+effort. For clarification of what this means:
+
+> Unnecessarily performing a task that has already been successfully
+> completed by others.
+
+This often happens because of the [NIH syndrome]. Both concepts will play
+an important role when choosing the technologies to build *iai* upon, bad
+decisions in this way may cause long delays for releasing usable software.
+
+### 3.2. 
 
