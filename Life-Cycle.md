@@ -7,7 +7,7 @@ on a document to introduce the project to others.
 
 ### Design principles
 
-The life cycle of iai began, after the idea, on its [design principles].
+The life cycle of *iai* began, after the idea, on its [design principles].
 They are meant to be a strong foundation to build *iai* upon them.
 
 The self-discussion can be followed on [#1], it will be a work in progress
@@ -18,7 +18,7 @@ until the 1.0.0 release.
 
 ### Goals aka *requeriments*
 
-After the definition of its [design principles], the life cycle of iai
+After the definition of its [design principles], the life cycle of *iai*
 continues on defining its [goals].
 
 The self-discussion can be followed on [#2], it will be a work in progress
@@ -36,13 +36,13 @@ Currently working on this. See the [overall analysis] document and the self-disc
 
 ### The choice of the programming language
 
-Not started yet. Well this is not really correct, but let's [follow an order] and don't put the cart before the horse.
-
 [follow an order]: http://en.wikipedia.org/wiki/Best_Coding_Practices
 
-·
+Not started yet. Well, this is not really correct, but let's [follow an order] and *don't put the cart before the horse*.
 
 ### Definition of the code conventions and style guide
+
+Not started yet.
 
 ## Phase 2: Development
 
