@@ -8,7 +8,7 @@ on a document to introduce the project to others.
 ### Design principles
 
 The life cycle of iai began, after the idea, on its [design principles].
-They are meant to be a strong foundation to build the software upon them.
+They are meant to be a strong foundation to build *iai* upon them.
 
 The self-discussion can be followed on [#1], it will be a work in progress
 until the 1.0.0 release.
