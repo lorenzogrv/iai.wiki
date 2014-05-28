@@ -3,7 +3,9 @@
 This is currently a roadmap of the project that may eventually be converted
 on a document to introduce the project to others.
 
-## Design principles
+## Phase 1: Planning
+
+### Design principles
 
 The life cycle of iai began, after the idea, on its [design principles].
 They are meant to be a strong foundation to build the software upon them.
@@ -14,35 +16,42 @@ until the 1.0.0 release.
 [design principles]: https://github.com/laconbass/iai/wiki/Design-Principles
 [#1]: https://github.com/laconbass/iai/issues/1
 
-## Goals aka *requeriments*
+### Goals aka *requeriments*
 
-After the definition of its design principles, the life cycle of iai
-continues on its goals.
+After the definition of its [design principles], the life cycle of iai
+continues on defining its [goals].
 
 The self-discussion can be followed on [#2], it will be a work in progress
 until the 1.0.0 release.
 
+[goals]: https://github.com/laconbass/iai/wiki/Goals
 [#2]: https://github.com/laconbass/iai/issues/2
 
-## Architecture
+### Overall Analysis
 
-Not started yet.
+Currently working on this. [See here](https://github.com/laconbass/iai/wiki/Overall-Analysis) the document
 
-## Design
-
-Not started yet.
-
-## The choice of the programming language
+### The choice of the programming language
 
 Not started yet. Well this is not really correct, but let's [follow an order]
 and don't put the cart before the horse.
 
 [follow an order]: http://en.wikipedia.org/wiki/Best_Coding_Practices
 
-## Definition of the code conventions and style guide
+### Definition of the code conventions and style guide
+
+## Phase 2: Development
+
+Not started yet. This will be done incrementally, following agile practices.
+
+### Architecture
 
 Not started yet.
 
-## Development
+### Design
+
+Not started yet.
+
+### Implementation
 
 Not started yet.
