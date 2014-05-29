@@ -389,9 +389,10 @@ A large number of configuration files with lots of parameters is often
 an indicator of an unnecessarily complex application design. The same
 applies to functions with [too many parameters].
 
+[too many parameters]: http://c2.com/cgi/wiki?TooManyParameters
+[configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
+
 Asume conventions to avoid the [configuration hell] but allow configuration
 when need. That way the system gains simplicity without losing flexibility.
 
-[configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
-[too many parameters]: http ://c2.com/cgi/wiki?TooManyParameters
 
