@@ -1,6 +1,6 @@
 # The iai design principles
 
-## 1. Principles of design principles (READ)
+## 1. Principles of researching principles (READ)
 
 Keep in mind the foundation and goals of design principles for defining
 the design principles.
@@ -17,6 +17,19 @@ the design principles.
 Be aware of the principles that are the foundation of the disciplines that
 programming languages were derived around, and especially of the experience
 from years of research by the sofware development community.
+
+**Don't trust self-proclaimed gurus**
+
+> No individual has the absolute knowledge about something, the whole
+> community has the absolute knowledge about anything.
+>
+> *[@laconbass], on [this thread](https://github.com/laconbass/iai/issues/1#issuecomment-44346366)*
+
+[@laconbass]: http://lorenzogrv.com
+
+Don't adopt assertions from individuals if there is an argued discussion on
+the community about that assertions being possible fallacies. Trust
+assertions when community support them widely.
 
 ### 1.2. Extract conclusions thoroughly
 
@@ -346,16 +359,39 @@ This often happens because of the [NIH syndrome]. Both concepts will play
 an important role when choosing the technologies to build *iai* upon, bad
 decisions in this way may cause long delays for releasing usable software.
 
-### 3.2. Don't trust self-proclaimed gurus
+### 3.2. Keep it Simple (KISS)
 
-> No individual has the absolute knowledge about something, the whole
-> community has the absolute knowledge about anything.
+> There are two ways of constructing a software design: one way is to make
+> it so simple that there are obviously no deficiencies; the other way is
+> to make it so complicated that there are no obvious deficiencies. The
+> first method is far more difficult.
 >
-> *[@laconbass], on [this thread](https://github.com/laconbass/iai/issues/1#issuecomment-44346366)*
+> *Richard A.C. Hoare, "The Emperor's Old Clothes" - 1981*
 
-[@laconbass]: http://lorenzogrv.com
+While designing, do the following sequence:
 
-Don't adopt assertions from individuals if there is an argued discussion on
-the community about that assertions being possible fallacies. Trust
-assertions when community support them widely.
+1. Start from the very simple sketch (very few elements).
+2. As relations between components evolve, observe the obvious
+   deficiences that will break with the design principles.
+3. Fix the deficiencies, even introducing complexity on the design.
+4. Observe the other deficiencies now appeared.
+5. Repeat 3 and 4 until there are *no obvious deficiencies*.
+6. Now the system is **too complex**.
+
+There's no perfect system. Simplicity and complexity must be balanced
+to accomplish some kind of *equilibrium*. The perpetual balance is a
+panacea - not possible - so **apply simplicity and complexity as a
+strategy to solve problems, not to reach the perfectness**.
+
+### 3.3. Convention over configuration
+
+A large number of configuration files with lots of parameters is often
+an indicator of an unnecessarily complex application design. The same
+applies to functions with [too many parameters].
+
+Asume conventions to avoid the [configuration hell] but allow configuration
+when need. That way the system gains simplicity without losing flexibility.
+
+[configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
+[too many parameters]: http ://c2.com/cgi/wiki?TooManyParameters
 
