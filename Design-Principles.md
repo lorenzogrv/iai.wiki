@@ -392,7 +392,7 @@ applies to functions with [too many parameters].
 [too many parameters]: http://c2.com/cgi/wiki?TooManyParameters
 [configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
 
-Asume conventions to avoid the [configuration hell] but allow configuration
+Assume conventions to avoid the [configuration hell] and allow configuration
 when need. That way the system gains simplicity without losing flexibility.
 
 
