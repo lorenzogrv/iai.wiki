@@ -18,7 +18,9 @@ goals, will come later.
 Developing with *iai* should be as fast as saying the word, once developers
 dived through the learning curve.
 
-### Agile, aka *adaptability to changes*
+### Agile
+
+> aka *adaptability to changes*
 
 *iai* should maximize the reusability of every project's code, even between
 projects, while minimizing the impact of changes on any package or component.
