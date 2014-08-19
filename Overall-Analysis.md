@@ -19,7 +19,7 @@ One important concept on this description is **[automate]**:
 
 > the use of various control systems for operating equipment with minimal or reduced human intervention
 
-There two types of automation:
+There are two types of automation:
 
 1. **feedback control**: taking measurements using a sensor and making calculated adjustments to keep the measures within a set range.
 2. **sequence control**: a programed sequence of discrete operations that will perform different actions depending on various system states.
@@ -41,10 +41,15 @@ According to the [methodology] goal we must support agile thoughts, so
 
 > Let **methodology** be a sequence which we iterate over continuously
 
-> Let the default methodology be the following sequence, being it a loop:
+> Let the default methodology be the following iterable sequence:
 >
-> 1. Definition of the features to be implemented (if there is none defined yet)
+> 1. Define the features to be implemented
 > 2. Prioritize the features to be implemented
+> 3. Determine the due date for the next feature??
+> 4. Select a feature to be implemented
+> 5. Implement the feature
+
+
 
 
 
