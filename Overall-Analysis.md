@@ -3,6 +3,7 @@
 [goals]: https://github.com/laconbass/iai/wiki/Goals
 [automate]: http://en.wikipedia.org/wiki/Automate
 [convention over configuration]: https://github.com/laconbass/iai/wiki/Design-Principles#33-convention-over-configuration
+[methodology driven]: https://github.com/laconbass/iai/wiki/Goals#methodology-driven
 
 Analyzing the [goals] it's clear that *iai* will be a complex system:
 
@@ -32,7 +33,7 @@ We can't automate something unknown, so we have 2 options:
 1. ask the user what methodology wants to use (any could be used according to [methodology driven]); or
 2. default to the convention (we must have a default according to [convention over configuration]).
 
-So the user should be able to extend the program with her own methodology through configuration. For user experience, the program should provide an way to interactively define the methodology.
+So the user should be able to extend the program with her own methodology through configuration. For user experience, the program should provide a way to interactively define the methodology.
 
 * * *
 
