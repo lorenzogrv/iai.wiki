@@ -1,11 +1,12 @@
 # iai
 
-> iai is a general purpose solution to automate the software development process
-> of web based applications, dramatically reducing the time needed to succesfully
-> deliver ready-to-use features.
+> iai is a tool to automate the software development process of web based
+> applications, dramatically reducing the time needed to succesfully deliver
+> ready-to-use features.
 
-Handcrafted from scratch by a crazy human with limitless imagination, that will
-never learn the art and science of programming and will enjoy it forever. 
+Handcrafted from scratch by a crazy human with limitless imagination, that
+will never learn the art and science of programming and will enjoy it
+forever. 
 
 ## Philosophy behind the *iai* term
 
