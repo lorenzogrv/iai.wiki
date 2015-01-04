@@ -47,11 +47,12 @@ code so document does not seem ugly on plain text editors:
 
 `</article>`
 
-> articles may omit the "go to TOC" link it it becomes verbose:
+> Articles may omit the "go to TOC" link it it becomes verbose.
+> Be generous with "#" for 3rd level and onwards headings.
 
 <article><a name="name-vs-id"></a>
 
-### Use HTML Anchors with 'name' or 'id'?
+#### Use HTML Anchors with 'name' or 'id'?
 
 [QA on SO]: (http://stackoverflow.com/questions/484719/html-anchors-with-name-or-id)
 [HTML 5 draft]: http://www.w3.org/html/wg/drafts/html/master/browsers.html#scroll-to-fragid)
