@@ -1,13 +1,11 @@
 # iai conventions for `.md` docs
 
-**View this document in source code form as example**
-
 A bit of HTML is convenient to provide basic navigation within the own
 document. Specially on documentation that is not read on its source
 code form.
 
 This navigation is provided through HTML anchors pointing to tag ids,
-and markdown links.
+and markdown links. **View this document in source code form as example**
 
 > Anchors must be above titles:
 
@@ -33,17 +31,21 @@ and markdown links.
 
 ## Use HTML for anchors and markdown for links
 
-> Use `article` tags for navigation, as they will be probably
-> rendered on screen. It's better to inline it with the html
-> code so document does not seem ugly on plain text editors:
+Use `article` tags for navigation, as they will be probably
+rendered on screen. It's better to inline it with the HTML
+code so document does not seem ugly on plain text editors:
 
-> The line to insert in-browser navigation:
+> The nice line to insert in-browser navigation:
 
-    `<article id="link-reference">[go to TOC](#TOC)`
+`<article id="link-reference">[go to TOC](#TOC)`
 
-> remember to close articles:
+> **As I am currently only rendering on github, I should use:
 
-    `</article>`
+`<article><a name="link-reference"></a>[go to TOC](#TOC)`
+
+> remember to close article tags:
+
+`</article>`
 
 </article>
 
@@ -55,15 +57,11 @@ and markdown links.
 
 [QA on SO]: (http://stackoverflow.com/questions/484719/html-anchors-with-name-or-id)
 [HTML 5 draft]: http://www.w3.org/html/wg/drafts/html/master/browsers.html#scroll-to-fragid)
-[L.]: http://some.domain.reference/to/the/autor/source
 
 > After reading on this [QA on SO] and according to [HTML 5 draft] 
 > **the latter seems better**, as it renders nice with the HTML 5 output
 > generated after its conversion to HTML by most parsers.
 > _([L.] @ January 2015 )_
-
-That form of writing the author source cite and the time is convinient,
-but on this example leads to a non existent url.
 
 </article>
 
@@ -73,8 +71,16 @@ but on this example leads to a non existent url.
 
 ## Use a semantic markup and provide reference
 
+> Reference should appear below the title (view the source code
+> to understand how reference links are provided).
+
+[L.]: http://some.domain.reference/to/the/autor/source
 [reference]: http:/does-not-exist.sure
 [guru text]: ./Design-Principles#READ
+
+
+Use literal cites mentioning the author source. On cites mentioning
+sources that are expected to change, include a time reference.
 
 > The source markup should be semantic, thus understandable by readers.
 > _(L. @ January 2015)_
