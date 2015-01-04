@@ -47,7 +47,9 @@ code so document does not seem ugly on plain text editors:
 
 `</article>`
 
-<article><a name="name-vs-id"></a>[go to TOC](#TOC)
+> articles may omit the "go to TOC" link it it becomes verbose:
+
+<article><a name="name-vs-id"></a>
 
 ### Use HTML Anchors with 'name' or 'id'?
 
