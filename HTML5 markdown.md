@@ -39,11 +39,11 @@ code so document does not seem ugly on plain text editors:
 
 `<article id="link-reference">[go to TOC](#TOC)`
 
-> **As I am currently only rendering on github, I should use:
+> As I am currently only rendering on github, **I should use**:
 
 `<article><a name="link-reference"></a>[go to TOC](#TOC)`
 
-> remember to close article tags:
+> **remember to close article tags**:
 
 `</article>`
 
