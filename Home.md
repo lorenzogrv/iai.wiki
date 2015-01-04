@@ -23,17 +23,15 @@ suggests quickness. This attribute built the slogan:
 
 > **As fast as say "iai"**
 
-#### a mental attitude
+## A mental attitude
 
 [mental attitude]: http://www.thefreedictionary.com/mental+attitude
 
-That deep philosophical meaning explained above is not trivial. the term refers
+That deep philosophical meaning explained above is not trivial. *iai* refers
 to a [mental attitude], a mental state involving beliefs and feelings and values
 and dispositions to act in certain ways.
 
 > iai helps the developer to get focus on working through attitude.
-
-Training through repetition is the path to master a technique.
 
 > Should I really deep on the definition of the attitude, or simply on the
 > sequence it implies? _(L. @ January 2015)
@@ -41,9 +39,15 @@ Training through repetition is the path to master a technique.
 It's all about the time it takes to reach a decision about something and
 to get the job done. Stablishing methodologies for determined tasks, and
 improving them continuously by judging the adecuacy of the results and
-even its effectiveness, allows reaching good working practices. Once
-automated, they become a powerful tool to dramatically reduce the time
-to produce results.
+even its effectiveness, allows reaching good working practices.
+
+> Training through repetition is the path to master a technique.
+
+Once methodologies are automated, they become a powerful tool
+to dramatically reduce the time to produce results.
+
+At the core of this project definition, this results must be ready-to-use
+features for web-based application.
 
 ## The life cycle
 
