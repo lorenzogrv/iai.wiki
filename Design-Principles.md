@@ -1,6 +1,7 @@
 # The iai design principles
 
 <a name="TOC"></a>
+## Table of contents
 
 - [Principles for principle research (READ)](#READ)
   - [Rely on the software community experience](#rEAD)
@@ -26,6 +27,8 @@
 3. [Avoid known blunders](#blunders)
   - [Don't reinvent the wheel (DRY)](#DRY)
   - [Keep it simple (KISS)](#KISS)
+
+* * *
 
 ## <a name="READ"></a> Principles for defining principles (READ)
 
