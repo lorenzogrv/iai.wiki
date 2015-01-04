@@ -24,11 +24,83 @@
       - [The Acyclic Dependencies Principle](#DAG)
       - [The Stable Dependencies Principle](#stability)
       - [The Stable Abstractions Principle](#abstractness)
-3. [Avoid known blunders](#blunders)
+- [Avoid relapsing on known blunders](#blunders)
   - [Don't reinvent the wheel (DRY)](#DRY)
   - [Keep it simple (KISS)](#KISS)
 
 * * *
+
+## <a name="blunders"></a> Avoid relapsing on known blunders
+
+There are lots of known practices, some really old and some not so, that are
+identified as bad practices (aka [Anti Patterns]).
+
+[Anti Patterns]: http://c2.com/cgi/wiki?AntiPattern
+[lots of them]: http://c2.com/cgi/wiki?AntiPatternsCatalog
+
+There are [lots of them], but some are specially important to keep in mind
+while designing. This section holds principles to avoid them.
+
+### <a name="DRY"></a> Don't reinvent the wheel (DRY)
+
+[reinventing the wheel]: http://c2.com/cgi/wiki?ReinventingTheWheel
+[NIH syndrome]: http://c2.com/cgi/wiki?NotInventedHere
+
+It's a common mistake *[reinventing the wheel]*, as a kind of redundant
+effort. For clarification of what this means:
+
+> Unnecessarily performing a task that has already been successfully
+> completed by others.
+
+This often happens because of the [NIH syndrome]. Both concepts will play
+an important role when choosing the technologies to build *iai* upon, bad
+decisions in this way may cause long delays for releasing usable software.
+
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+Mental note ([@laconbass]): I suffer noticeably the NIH syndrome. Take care.
+
+### <a name="KISS"></a> Keep it Simple (KISS)
+
+> There are two ways of constructing a software design: one way is to make
+> it so simple that there are obviously no deficiencies; the other way is
+> to make it so complicated that there are no obvious deficiencies. The
+> first method is far more difficult.
+>
+> *Richard A.C. Hoare, "The Emperor's Old Clothes" - 1981*
+
+An example in practice: while designing, do the following sequence:
+
+1. Start from the very simple sketch (very few elements).
+2. As relations between components evolve, observe the obvious
+   deficiences that will break with the design principles.
+3. Fix the deficiencies, even introducing complexity on the design.
+4. Observe the other deficiencies now appeared.
+5. Repeat 3 and 4 until there are *no obvious deficiencies*.
+6. Now the system is **too complex**.
+
+The [rule of thumb]:
+
+There's no perfect system. Simplicity and complexity must be balanced
+to accomplish some kind of *equilibrium*. The perpetual balance is a
+panacea - not possible - so **apply simplicity and complexity as a
+strategy to solve problems, not to reach the perfectness**.
+
+### <a name="COC"></a> [Convention over configuration]
+
+Assume conventions to avoid the [configuration hell] and allow configuration
+when need. That way the system gains simplicity without losing flexibility.
+
+The [rule of thumb]:
+
+A large number of configuration files with lots of parameters is often
+an indicator of an unnecessarily complex application design. The same
+applies to functions with [too many parameters].
+
+[Convention over configuration]: http://en.wikipedia.org/wiki/Convention_over_configuration
+[too many parameters]: http://c2.com/cgi/wiki?TooManyParameters
+[configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
+
 
 <a id="name-vs-id">[go to TOC](#TOC)</a>
 
@@ -379,77 +451,4 @@ As stated by [uncle Bob]:
 
 Refer to its paper *[Stability]* for the concept of *Main Sequence*, the
 relationship between istability (I) and abstractness (A).
-
-
-## <a name="blunders"></a> 3. Avoid known blunders
-
-There are lots of known practices, some really old and some not so, that are
-identified as bad practices (aka [Anti Patterns]).
-
-[Anti Patterns]: http://c2.com/cgi/wiki?AntiPattern
-[lots of them]: http://c2.com/cgi/wiki?AntiPatternsCatalog
-
-There are [lots of them], but some are specially important to keep in mind
-while designing. This section holds principles to avoid them.
-
-### <a name="DRY"></a> Don't reinvent the wheel (DRY)
-
-[reinventing the wheel]: http://c2.com/cgi/wiki?ReinventingTheWheel
-[NIH syndrome]: http://c2.com/cgi/wiki?NotInventedHere
-
-It's a common mistake *[reinventing the wheel]*, as a kind of redundant
-effort. For clarification of what this means:
-
-> Unnecessarily performing a task that has already been successfully
-> completed by others.
-
-This often happens because of the [NIH syndrome]. Both concepts will play
-an important role when choosing the technologies to build *iai* upon, bad
-decisions in this way may cause long delays for releasing usable software.
-
-_This principle will be difficult to apply until it has a [rule of thumb]._
-
-Mental note ([@laconbass]): I suffer noticeably the NIH syndrome. Take care.
-
-### <a name="KISS"></a> Keep it Simple (KISS)
-
-> There are two ways of constructing a software design: one way is to make
-> it so simple that there are obviously no deficiencies; the other way is
-> to make it so complicated that there are no obvious deficiencies. The
-> first method is far more difficult.
->
-> *Richard A.C. Hoare, "The Emperor's Old Clothes" - 1981*
-
-An example in practice: while designing, do the following sequence:
-
-1. Start from the very simple sketch (very few elements).
-2. As relations between components evolve, observe the obvious
-   deficiences that will break with the design principles.
-3. Fix the deficiencies, even introducing complexity on the design.
-4. Observe the other deficiencies now appeared.
-5. Repeat 3 and 4 until there are *no obvious deficiencies*.
-6. Now the system is **too complex**.
-
-The [rule of thumb]:
-
-There's no perfect system. Simplicity and complexity must be balanced
-to accomplish some kind of *equilibrium*. The perpetual balance is a
-panacea - not possible - so **apply simplicity and complexity as a
-strategy to solve problems, not to reach the perfectness**.
-
-### <a name="COC"></a> [Convention over configuration]
-
-Assume conventions to avoid the [configuration hell] and allow configuration
-when need. That way the system gains simplicity without losing flexibility.
-
-The [rule of thumb]:
-
-A large number of configuration files with lots of parameters is often
-an indicator of an unnecessarily complex application design. The same
-applies to functions with [too many parameters].
-
-[Convention over configuration]: http://en.wikipedia.org/wiki/Convention_over_configuration
-[too many parameters]: http://c2.com/cgi/wiki?TooManyParameters
-[configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
-
 
