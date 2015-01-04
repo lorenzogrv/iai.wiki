@@ -30,6 +30,8 @@
 
 * * *
 
+<a id="name-vs-id">[go to TOC](#TOC)</a>
+
 ## <a name="READ"></a> Principles for defining principles (READ)
 
 [Principles in Practice]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
