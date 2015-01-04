@@ -1,11 +1,11 @@
 # iai conventions for `.md` docs
 
-> A bit of HTML is convenient to provide basic navigation within the own
-> document. Specially on documentation that is not read on its source
-> code form.
-
 **View this document in source code form to get a reference of how they
 should be written.**
+
+A bit of HTML is convenient to provide basic navigation within the own
+document. Specially on documentation that is not read on its source
+code form.
 
 > Use just the following line to insert in-browser navigation:
 
@@ -14,6 +14,10 @@ should be written.**
 > Anchors must be on the line before titles:
 
 <a name="TOC"></a>
+
+> There must allways be a entire blank line between high level elements
+> of different type.
+
 ## Table of contents
 
 1. Tips on specific decisions
@@ -23,11 +27,12 @@ should be written.**
 
 * * *
 
-> On documents that are rendered a lot to html, use articles:
+> On documents that are big use articles, as they will be viewed
+> probably rendered on screen. It's better to inline it with the
+> html code so document does not seem ugly on plain text editors:
 
-<article>
+<article><a id="name-vs-id">[go to TOC](#TOC)</a>
 
-<a id="name-vs-id">[go to TOC](#TOC)</a>
 #### Use HTML Anchors with 'name' or 'id'?
 
 [QA on SO]: (http://stackoverflow.com/questions/484719/html-anchors-with-name-or-id)
@@ -40,6 +45,25 @@ should be written.**
 
 That form of writing the author source cite and the time is convinient,
 but on this example leads to a non existent url.
+
+</article>
+
+<article id="semantic">
+
+
+## Use a semantic markup and provide reference
+
+[reference]: http:/does-not-exist.sure
+[guru text]: ./Design-Principles#READ
+
+> The source markup should be semantic, thus understandable by readers.
+> _(L.)_
+
+**TODO**
+
+- [ ] **This seems like [guru text], where is [reference]?**
+- [ ] Decide if improve or not this section as it provides too
+      an example for **TODO lists**
 
 </article>
 
