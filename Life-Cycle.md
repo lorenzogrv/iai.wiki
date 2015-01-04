@@ -44,7 +44,7 @@ Currently working on this. See the [overall analysis] document and the self-disc
 
 There must be conventions on how source code is written.
 
-- [HTML 5 + markdown](./Code-Conventions/HTML5-markdown)
+- [HTML 5 + markdown](https://github.com/laconbass/iai/wiki/HTML5-markdown)
 
 ## Phase 2: Development
 
