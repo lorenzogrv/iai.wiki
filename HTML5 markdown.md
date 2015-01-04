@@ -57,7 +57,7 @@ code so document does not seem ugly on plain text editors:
 > After reading on this [QA on SO] and according to [HTML 5 draft] 
 > **the latter seems better**, as it renders nice with the HTML 5 output
 > generated after its conversion to HTML by most parsers.
-> _([L.] @ January 2015 )_
+> _(L. @ January 2015 )_
 
 </article>
 
@@ -81,7 +81,7 @@ Use literal cites mentioning the author source. On cites mentioning
 sources that are expected to change, include a time reference.
 
 > The source markup should be semantic, thus understandable by readers.
-> _(L. @ January 2015)_
+> _([L.] @ January 2015)_
 
 **TODO**
 
