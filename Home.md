@@ -47,7 +47,7 @@ Once methodologies are automated, they become a powerful tool
 to dramatically reduce the time to produce results.
 
 At the core of this project definition, this results must be ready-to-use
-features for web-based application.
+features for web-based applications.
 
 ## The life cycle
 
