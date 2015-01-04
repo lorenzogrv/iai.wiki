@@ -34,15 +34,17 @@ Currently working on this. See the [overall analysis] document and the self-disc
 [overall analysis]: https://github.com/laconbass/iai/wiki/Overall-Analysis
 [#4]: https://github.com/laconbass/iai/issues/4
 
-### The choice of the programming language
+### The choice of the technologies
 
 [follow an order]: http://en.wikipedia.org/wiki/Best_Coding_Practices
 
-Not started yet. Well, this is not really correct, but let's [follow an order] and *don't put the cart before the horse*.
+"Not started yet". Well, this is not really correct, but let's [follow an order] and *don't put the cart before the horse*.
 
 ### Definition of the code conventions and style guide
 
-Not started yet.
+There must be conventions on how source code is written.
+
+- [HTML 5 + markdown](./Code-Conventions/HTML5-markdown)
 
 ## Phase 2: Development
 
