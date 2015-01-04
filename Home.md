@@ -23,6 +23,33 @@ suggests quickness. This attribute built the slogan:
 
 > **As fast as say "iai"**
 
+## iai is a mental attitude
+
+That deep philosophical meaning explained above is not trivial.
+
+**TODO**
+- [ ] Explain what is iai
+   - storm: discipline, might
+
+[mental attitude]: http://www.thefreedictionary.com/mental+attitude
+
+> A complex mental state involving beliefs and feelings and values
+> and dispositions to act in certain ways; "he had the attitude that work was fun"
+
+Attitude: 
+1. A settled way of thinking or feeling about something
+
+Settled:
+1. Resolve or reach an agreement about (an argument or problem)
+
+> a settled way of thinking or feeling about someone or something, typically one that is reflected in a person's behavior.
+
+2. Reach a decision about; determine
+
+Ex: A sensitive attitude to cultural differences is necessary if the alliance is to succeed.
+
+Reach
+
 ## The life cycle
 
 If you want to learn more, follow to [the life cycle].
