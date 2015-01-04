@@ -47,10 +47,6 @@ code so document does not seem ugly on plain text editors:
 
 `</article>`
 
-</article>
-
-* * *
-
 <article><a name="name-vs-id"></a>[go to TOC](#TOC)
 
 ### Use HTML Anchors with 'name' or 'id'?
@@ -64,6 +60,8 @@ code so document does not seem ugly on plain text editors:
 > _([L.] @ January 2015 )_
 
 </article>
+
+> remember to use rules to split sections:
 
 * * *
 
