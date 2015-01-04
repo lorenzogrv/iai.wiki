@@ -11,7 +11,7 @@ and markdown links.
 
 > Anchors must be above titles:
 
-<article id="TOC">
+<article><a id="TOC"></a>
 
 ## Table of contents
 
