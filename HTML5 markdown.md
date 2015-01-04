@@ -17,7 +17,7 @@ and markdown links. **View this document in source code form as example**
 
 1. [Code for navigation](#doc-nav)
   - [Use HTML Anchors with 'name' or 'id'?](#name-vs-id)
-1. [Cites and TODOs](#semantic)
+1. [Cites and TODOs](#TODOs)
 
 </article>
 
@@ -27,7 +27,7 @@ and markdown links. **View this document in source code form as example**
 
 > On big documents, articles too
 
-<article id="doc-nav">[go to TOC](#TOC)
+<article><a name="doc-nav"></a>[go to TOC](#TOC)
 
 ## Use HTML for anchors and markdown for links
 
@@ -51,7 +51,7 @@ code so document does not seem ugly on plain text editors:
 
 * * *
 
-<article id="name-vs-id">[go to TOC](#TOC)
+<article><a name="name-vs-id"></a>[go to TOC](#TOC)
 
 ### Use HTML Anchors with 'name' or 'id'?
 
@@ -67,7 +67,7 @@ code so document does not seem ugly on plain text editors:
 
 * * *
 
-<article id="semantic">[go to TOC](#TOC)
+<article><a name="TODOs">[go to TOC](#TOC)
 
 ## Use a semantic markup and provide reference
 
