@@ -10,7 +10,7 @@ forever.
 
 ## Philosophy behind the *iai* term
 
-The name *iai* is taken from the japanesse martial art *iaido*. Under the
+The term *iai* is taken from the japanesse martial art *iaido*. Under the
 hood it has a deep philosophical meaning. *iaido* is the path of personal
 reintegration, the fight against the ego to reach the purity of mind,
 *The union of mental and physical entities to reach the harmony of the
