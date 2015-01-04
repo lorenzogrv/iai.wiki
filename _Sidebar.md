@@ -6,7 +6,7 @@
 - [Design Principles](Design-Principles)
 - [Goals](Goals)
 - [Code conventions and style guides](Code-Conventions)
-  - [markdown documents](Code-Conventions/mix-markdown-with-html)
+  - [HTML5 markdown](Code-Conventions/HTML5-markdown)
 - [Overall Analysis](Overall-Analysis)
 
 * * *
