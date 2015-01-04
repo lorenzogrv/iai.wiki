@@ -1,9 +1,30 @@
 # The iai design principles
 
-## 1. Principles of researching principles (READ)
+1. [Principles for principle research (READ)](#1)
+  1. [Rely on the software community experience](#1.1)
+  1. [Extract conclusions thoroughly](#1.2)
+  1. [Availability to improve continuosly](#1.3)
+  1. [Defend Against bad design](#1.4)
+1. [Follow de principles of OOD](#2)
+  1. [The five principles of objects design (SOLID)](#2.1)
+    1. [The single responsibility principle](#2.1.1)
+    1. [The open-closed principle](#2.1.2)
+    1. [The Liskov substitution principle](#2.1.3)
+    1. [The interface segregation principle](#2.1.4)
+    1. [The dependency inversion principle](#2.1.5)
+  1. [The six principles about package design](#2.2)
+    1. [Package cohesion](#2.2.1)
+      1. [The Reuse/Release Equivalency Principle](#2.1.1.1)
+      1. [The Common Closure Principle](#2.1.1.2)
+      1. [The Common Reuse Principle](#2.1.1.3)
+    1. [Loose coupling](#2.2.2)
+      1. [The Acyclic Dependencies Principle](#2.2.2.1)
+      1. [The Stable Dependencies Principle](#2.2.2.2)
 
-Keep in mind the foundation and goals of design principles for defining
-the design principles.
+## 1. Principles for defining principles (READ) [[#|1]]
+
+Keep in mind the goals of design principles for defining the design
+principles.
 
 > A good design principle should help generate ideas and enable you to
 > think through design implications
@@ -11,14 +32,16 @@ the design principles.
 > *[Rebecca J. Wirfs-Brock], [Principles in Practice] - (2009)*
 
 [Principles in Practice]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
+[rule of thumb]: http://en.wikipedia.org/wiki/Rule_of_thumb
 
-### 1.1. Research and rely on the software community experience
+### 1.1. Rely on the software community experience [[#|1.1]]
 
 Be aware of the principles that are the foundation of the disciplines that
 programming languages were derived around, and especially of the experience
-from years of research by the sofware development community.
+from years of research by the sofware development community. Research
+through them to define design principles.
 
-**Don't trust self-proclaimed gurus**
+A simple [rule of thumb]: **Don't trust self-proclaimed gurus**
 
 > No individual has the absolute knowledge about something, the whole
 > community has the absolute knowledge about anything.
@@ -31,28 +54,34 @@ Don't adopt assertions from individuals if there is an argued discussion on
 the community about that assertions being possible fallacies. Trust
 assertions when community support them widely.
 
-### 1.2. Extract conclusions thoroughly
+### 1.2. Extract conclusions thoroughly [[#|1.2]]
 
 Do a granular research and **don't put just a link**, principles must be
 reasoned. That said, links to historically relevant articles are a must for
 future awareness. Condense the basics while providing references to deep
 into the concepts, avoid unnecessarily long definitions.
 
-### 1.3. Availability to improve continuously
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+### 1.3. Availability to improve continuously [[#|1.3]]
 
 Every principle should be reviewed often, without being afraid of changing
 it. Like experience evolves, knowledge also evolves, like the whole software
 community evolves. That said, this principles should not change, except on
 major releases, to keep consistency.
 
-### 1.4. Defend against bad design
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+### 1.4. Defend against bad design [[#|1.4]]
 
 The design principles must be a tool to detect bad designs, a guide to
 measure the strongness or weakness of designs. That's the key to anticipate
 and avoid future maintainability troubles.
 
 
-## 2. Follow the principles of OOD
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+## 2. Follow the principles of OOD [[#|2]]
 
 These principles expose the dependency management aspects of Object Oriented
 Design. Poor dependency management leads to code that is hard to change,
@@ -70,12 +99,12 @@ assumes every language implements classes by itself. Alternatively, the
 *class* concept  may be used as it is the de-facto standard, but apply it as
 being semantically equivalent to **builder**.
 
-### 2.1. The five principles of objects design (SOLID)
+### 2.1. The five principles of objects design (SOLID) [[#|2.1]]
 
 These principles govern the *micro-structure* of object-oriented
 applications. That's the structure of software entities, or objects.
 
-#### 2.1.1. The single responsibility principle
+#### 2.1.1. The single responsibility principle [[#|2.1.1]]
 
 > ~~A class~~ Objects should have one, and only one, reason to change.
 >
@@ -93,9 +122,8 @@ The following statement can be used as a [rule of thumb]:
 [questioned this principle]: http://c2.com/cgi/wiki?MinimumNumberOfClassesAndMethods
 [xtreme experts]: http://c2.com/cgi/wiki?WelcomeVisitors
 [applied correctly]: http://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf
-[rule of thumb]: http://en.wikipedia.org/wiki/Rule_of_thumb
 
-#### 2.1.2. The open-closed principle
+#### 2.1.2. The open-closed principle [[#|2.1.2]]
 
 > Software entities should be open for extension, but closed for
 > modification.
@@ -120,7 +148,7 @@ rigid, unpredictable and unreusable.
 
 Note that 100% closure is not attainable, closure must be strategic.
 
-#### 2.1.3. The Liskov substitution principle
+#### 2.1.3. The Liskov substitution principle [[#|2.1.3]]
 
 > What is wanted here is something like the following substitution property:
 > If for each object o<sub>1</sub> of type S there is an object o<sub>2</sub>
@@ -140,7 +168,9 @@ principle in practice (from [this article](https://docs.google.com/file/d/0BwhCY
 > be able to use objects derived from those base objects ~~classes~~
 > without knowing it.
 
-#### 2.1.4. The interface segregation principle
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+#### 2.1.4. The interface segregation principle [[#|2.1.4]]
 
 > Clients should not be forced to depend upon interfaces that they do not
 > use.
@@ -149,7 +179,7 @@ principle in practice (from [this article](https://docs.google.com/file/d/0BwhCY
 
 That's, objects should not inherit properties that will never been used.
 
-#### 2.1.5. The dependency inversion principle
+#### 2.1.5. The dependency inversion principle [[#|2.1.5]]
 
 > A. High level modules should not depend upon low level modules. Both
 > should depend upon abstractions.
@@ -173,17 +203,19 @@ a bad design):
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 
-### 2.2. The six principles about package design
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+### 2.2. The six principles about package design [[#|2.2]]
 
 These principles govern the *macro structure* of **large** object-oriented
 applications. That's, the structure of packages that will be released
 independently.
 
-### 2.2.1. Package cohesion
+### 2.2.1. Package cohesion [[#|2.2.1]]
 
 This principles tell us what to put inside packages.
 
-#### 2.2.1.1 The Reuse/Release Equivalency Principle
+#### 2.2.1.1 The Reuse/Release Equivalency Principle [[#|2.2.1.1]]
 
 > The granule of reuse is the granule of release. Only components that are
 > released through a tracking system can be effectively reused. This granule
@@ -197,7 +229,9 @@ That's, code that is not released independently, can't be reused.
 To reuse packages, only a link with their tracking system is need, thus
 allowing us to choose when to upgrade to a new release if there is any.
 
-#### 2.2.1.2 The Common Closure Principle
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+#### 2.2.1.2 The Common Closure Principle [[#|2.2.1.2]]
 
 > The objects in a package should be closed together against the same kinds
 > of changes. A change that affects a package affects all the objects in
@@ -218,9 +252,11 @@ are likely to change for the same reasons. That way, when a change in
 requirements comes along, that change has a good chance of being restricted
 to a minimal number of packages.
 
-#### 2.2.1.3 The Common Reuse Principle
+_This principle will be difficult to apply until it has a [rule of thumb]._
 
-> The objects in a package are reused together. If your reuse one of the
+#### 2.2.1.3 The Common Reuse Principle [[#|2.2.1.3]]
+
+> The objects in a package are reused together. If you reuse one of the
 > objects in a package, you reuse them all.
 >
 > *Robert Cecil Martin aka [uncle Bob], [Granularity]*
@@ -228,14 +264,16 @@ to a minimal number of packages.
 This principle helps us to decide which objects should be placed into a
 package. It's ideal that when a package depends upon another, depends upon
 every object in the latter. Otherwise the former will be redistributing
-more than is necessary, and wasting lots of effort.
+more than is necessary, thus wasting effort.
 
-### 2.2.2. Loose coupling
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+### 2.2.2. Loose coupling [[#|2.2.2]]
 
 This principles refer to the couplings between packages, and provide metrics
 that evaluate the package structure of a system to determine its quality.
 
-#### 2.2.2.1 The Acyclic Dependencies Principle
+#### 2.2.2.1 The Acyclic Dependencies Principle [[#|2.2.2.1]]
 
 > The dependency structure between packages must be a Directed Acyclic Graph
 > ([DAG]). That is, there must be no cycles in the dependency structure.
@@ -248,14 +286,14 @@ That's, the overall package structure must be formed by a collection of
 vertices (packages) and directed edges (relations between packages), each
 edge connecting one vertex to another, such that there is no way to start
 at some vertex *v* and follow a sequence of edges that eventually loops
-back to *v* again.
+back to *v* again. Such cycles make it very difficult to isolate modules
+thus unit testing and releasing become very difficult and error prone.
 
-When a cycle is found, it must be broken. This can be accomplished by
-applying the dependency inversion principle or by adding another package
-*in the middle*. Such cycles make it very difficult to isolate modules thus
-unit testing and releasing become very difficult and error prone.
+**The [rule of thumb]: When a cycle is found, it must be broken.** This can be
+accomplished by applying the dependency inversion principle or by adding
+another package *in the middle*.
 
-#### 2.2.2.2 The Stable Dependencies Principle
+#### 2.2.2.2 The Stable Dependencies Principle [[#|2.2.2.2]]
 
 > The dependencies between packages in a design should be in the direction
 > of the stability of the packages. A package should only depend upon
@@ -277,13 +315,13 @@ packages will be difficult to change in practice.
 
 **Measuring the _positional stability_ of a package**
 
-- *Ca* - Afferent Couplings: The number of objects outside the package that
+- *`Ca`* - Afferent Couplings: The number of objects outside the package that
   depend upon objects within the package.
-- *Ce* - Efferent Couplings: The number of objects inside the package that
+- *`Ce`* - Efferent Couplings: The number of objects inside the package that
   depend upon objects outside this package.
-- *I* - Instability: *I = (Ce / (Ca+Ce))* This metric has the range *[0,1]*.
+- *`I`* - Instability: *I = (Ce / (Ca+Ce))* This metric has the range *[0,1]*.
 
-The Ca and Ce metrics are calculated by counting the number of objects
+The `Ca` and `Ce` metrics are calculated by counting the number of objects
 *outside* the package in question that have dependencies with the objects
 *inside* the package in question.
 
@@ -292,11 +330,10 @@ The Ca and Ce metrics are calculated by counting the number of objects
 - When a package has *I=0* it's maximally stable, so it is *responsible and
 independent*.
 
-According to the stable dependencies principle, a package *A* should depend
-on package *B* only if *A<sub>I</sub> > B<sub>I</sub>* .
+**The [rule of thumb]: A package *X* should depend on package *Y* only if
+*X<sub>I</sub> > Y<sub>I</sub>*.**
 
-
-#### 2.2.2.3 The Stable Abstractions Principle
+#### 2.2.2.3 The Stable Abstractions Principle [[#|2.2.2.3]]
 
 > Packages that are maximally stable should be maximally abstract. Instable
 > packages should be concrete. The abstraction of a package should be in
@@ -312,7 +349,7 @@ That's why **high-level implementations should never be placed into
 maximally stable packages** ( _I=0_ ), because they are not flexible enough
 to withstand changes on the design if they are needed.
 
-**Measuring the _abstractness_ of a package**
+The [rule of thumb]: **Measure the _abstractness_ of a package**
 
   _A = abstractObjects / totalObjects_
 
@@ -333,7 +370,7 @@ Refer to its paper *[Stability]* for the concept of *Main Sequence*, the
 relationship between istability (I) and abstractness (A).
 
 
-## 3. Avoid known blunders
+## 3. Avoid known blunders [[#|3]]
 
 There are lots of known practices, some really old and some not so, that are
 identified as bad practices (aka [Anti Patterns]).
@@ -344,7 +381,7 @@ identified as bad practices (aka [Anti Patterns]).
 There are [lots of them], but some are specially important to keep in mind
 while designing. This section holds principles to avoid them.
 
-### 3.1. Don't reinvent the wheel
+### 3.1. Don't reinvent the wheel [[#|3.1]]
 
 [reinventing the wheel]: http://c2.com/cgi/wiki?ReinventingTheWheel
 [NIH syndrome]: http://c2.com/cgi/wiki?NotInventedHere
@@ -359,7 +396,11 @@ This often happens because of the [NIH syndrome]. Both concepts will play
 an important role when choosing the technologies to build *iai* upon, bad
 decisions in this way may cause long delays for releasing usable software.
 
-### 3.2. Keep it Simple (KISS)
+_This principle will be difficult to apply until it has a [rule of thumb]._
+
+Mental note ([@laconbass]): I suffer noticeably the NIH syndrome. Take care.
+
+### 3.2. Keep it Simple (KISS) [[#|3.2]]
 
 > There are two ways of constructing a software design: one way is to make
 > it so simple that there are obviously no deficiencies; the other way is
@@ -368,7 +409,7 @@ decisions in this way may cause long delays for releasing usable software.
 >
 > *Richard A.C. Hoare, "The Emperor's Old Clothes" - 1981*
 
-While designing, do the following sequence:
+An example in practice: while designing, do the following sequence:
 
 1. Start from the very simple sketch (very few elements).
 2. As relations between components evolve, observe the obvious
@@ -378,12 +419,19 @@ While designing, do the following sequence:
 5. Repeat 3 and 4 until there are *no obvious deficiencies*.
 6. Now the system is **too complex**.
 
+The [rule of thumb]:
+
 There's no perfect system. Simplicity and complexity must be balanced
 to accomplish some kind of *equilibrium*. The perpetual balance is a
 panacea - not possible - so **apply simplicity and complexity as a
 strategy to solve problems, not to reach the perfectness**.
 
-### 3.3. Convention over configuration
+### 3.3. Convention over configuration [[#|3.3]]
+
+Assume conventions to avoid the [configuration hell] and allow configuration
+when need. That way the system gains simplicity without losing flexibility.
+
+The [rule of thumb]:
 
 A large number of configuration files with lots of parameters is often
 an indicator of an unnecessarily complex application design. The same
@@ -391,8 +439,5 @@ applies to functions with [too many parameters].
 
 [too many parameters]: http://c2.com/cgi/wiki?TooManyParameters
 [configuration hell]: http://c2.com/cgi/wiki?ConfigurationHell
-
-Assume conventions to avoid the [configuration hell] and allow configuration
-when need. That way the system gains simplicity without losing flexibility.
 
 
