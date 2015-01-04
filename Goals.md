@@ -3,9 +3,9 @@
 This document describes what are the goals of the project. How to reach these
 goals, will come later.
 
-> iai is a ~~general purpose solution~~ tool to automate the software development
-> process of web based applications, dramatically reducing the time needed
-> to succesfully deliver ready-to-use features.
+> iai is a tool to automate the software development process of web based
+> applications, dramatically reducing the time needed to succesfully deliver
+> ready-to-use features.
 
 
 ## Overall life-cycle goals
