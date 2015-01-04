@@ -18,16 +18,8 @@ and markdown links.
 > A TOC is always wellcome for in-document navigation :)
 
 1. [Code for navigation](#doc-nav)
-1. [Use HTML Anchors with 'name' or 'id'?](#name-vs-id)
+  - [Use HTML Anchors with 'name' or 'id'?](#name-vs-id)
 1. [Cites and TODOs](#semantic)
-
-> The line to insert in-browser navigation:
-
-    <article id="link-reference">[go to TOC](#TOC)
-
-> remember to close articles:
-
-    </article>
 
 </article>
 
@@ -37,13 +29,21 @@ and markdown links.
 
 > On big documents, articles too
 
-<article id><a id="name-vs-id">[go to TOC](#TOC)</a>
+<article id="doc-nav">[go to TOC](#TOC)
 
-## Use articles if need
+## Use HTML for anchors and markdown for links
 
-> On documents that are big use articles, as they will be viewed
-> probably rendered on screen. It's better to inline it with the
-> html code so document does not seem ugly on plain text editors:
+> Use `article` tags for navigation, as they will be probably
+> rendered on screen. It's better to inline it with the html
+> code so document does not seem ugly on plain text editors:
+
+> The line to insert in-browser navigation:
+
+    `<article id="link-reference">[go to TOC](#TOC)`
+
+> remember to close articles:
+
+    `</article>`
 
 </article>
 
@@ -51,7 +51,7 @@ and markdown links.
 
 <article id="name-vs-id">[go to TOC](#TOC)
 
-## Use HTML Anchors with 'name' or 'id'?
+### Use HTML Anchors with 'name' or 'id'?
 
 [QA on SO]: (http://stackoverflow.com/questions/484719/html-anchors-with-name-or-id)
 [HTML 5 draft]: http://www.w3.org/html/wg/drafts/html/master/browsers.html#scroll-to-fragid)
