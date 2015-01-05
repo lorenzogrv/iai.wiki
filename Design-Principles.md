@@ -250,15 +250,15 @@ possibility of eventual contradiction, can arise anywhere: in architecture,
 requeriments, code, or documentation. This effects can range from
 mis-implemented code and developer confusion to complete system failture.
 
-**The [rule of thumb]: It's ok to have mechanical, textual duplication (a 
+**The [rule of thumb]: It's ok to have mechanical, textual duplication** (a 
 repeatable, automatic derivation of one source file from some meta-level
-description), as long as the authoritative source is well known.**
+description), **as long as the authoritative source is well known.**
 
 This principle is related to [once and only once], but with a different
 objective: The **latter encourages to refactor to eliminate duplicated code
 and functionality, while the former encourages to identify the single,
-definitive source of every piece of knowledge used in the system**
-- [the single source of truth] - and use that source to generate applicable
+definitive source of every piece of knowledge used in the system** -
+[the single source of truth] - and use that source to generate applicable
 instances of that knowledge (code, documentation, tests, etc).
 
 </article>
