@@ -255,9 +255,9 @@ repeatable, automatic derivation of one source file from some meta-level
 description), **as long as the authoritative source is well known.**
 
 This principle is related to [once and only once], but with a different
-objective: The **latter encourages to refactor to eliminate duplicated code
-and functionality, while the former encourages to identify the single,
-definitive source of every piece of knowledge used in the system** -
+objective: The latter encourages to *refactor to eliminate duplicated code
+and functionality*, while the former encourages to *identify the single,
+definitive source of every piece of knowledge used in the system* -
 [the single source of truth] - and use that source to generate applicable
 instances of that knowledge (code, documentation, tests, etc).
 
