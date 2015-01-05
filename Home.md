@@ -34,7 +34,7 @@ and dispositions to act in certain ways.
 > iai helps the developer to get focus on working through attitude.
 
 > Should I really deep on the definition of the attitude, or simply on the
-> sequence it implies? _(L. @ January 2015)
+> sequence it implies? _(L. @ January 2015)_
 
 It's all about the time it takes to reach a decision about something and
 to get the job done. Stablishing methodologies for determined tasks, and
