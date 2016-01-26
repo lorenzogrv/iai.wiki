@@ -37,12 +37,13 @@ Currently working on this. See the [overall analysis] document and the self-disc
 ### The choice of the technologies
 
 [follow an order]: http://en.wikipedia.org/wiki/Best_Coding_Practices
+[not really correct]: https://github.com/laconbass/iai/issues/7 
 
-"Not started yet". Well, this is not really correct, but let's [follow an order] and *don't put the cart before the horse*.
+"Not started yet". Well, this is [not really correct], but let's [follow an order] and *don't put the cart before the horse*.
 
 ### Definition of the code conventions and style guide
 
-There must be conventions on how source code is written.
+There must be conventions on how documents and source code are written.
 
 - [HTML 5 + markdown](https://github.com/laconbass/iai/wiki/HTML5-markdown)
 
