@@ -7,7 +7,7 @@
 
 Analyzing the [goals] it's clear that *iai* will be a complex system:
 
-> iai is a ~~general purpose solution~~ program to automate the software development
+> iai is a program to automate the software development
 > process of web based applications, dramatically reducing the time needed
 > to succesfully deliver ready-to-use features.
 
@@ -37,25 +37,24 @@ So the user should be able to extend the program with her own methodology throug
 
 * * *
 
-According to the [methodology] goal we must support agile thoughts, so
+According to the [methodology driven] goal we must support agile thoughts, so
 
-> Let **methodology** be a sequence which we iterate over continuously
-
-> Let the default methodology be the following iterable sequence:
+> Let **methodology** be a sequence which we iterate over continuously,
+> being the default:
 >
-> 1. Define the features to be implemented
-> 2. Prioritize the features to be implemented
-> 3. Determine the due date for the next feature??
-> 4. Select a feature to be implemented
-> 5. Implement the feature
+> 1. Select a **task** to do
+> 1. Focus on doing that task until it's completed or focus is lost
 
+and
 
+> Let the default **task** selection posibilities be:
+>
+> 1. Task management
+> 1. Prioritize tasks
+> 1. Do a task
 
-
-
-
-
-First we must analyze the software development process itself. . Also, acording to the goals the behaviour of iai should be like the development methodology itself.
+First we must analyze the software development process itself. . Also, acording
+to the goals the behaviour of iai should be like the development methodology itself.
 .
 
 
@@ -63,14 +62,12 @@ quickly create applications by generating them automatically by "parsing" its sp
 
 At the very first we need some conventions to effectively automate
 
-1. A set of conventions: Some rules the source code should meetis generated.
-1. A set of tools to automate processes:
-  1. A code generator: A subprogram that writes source code based on its input. Let's call it *vim*
-  1. An analyst: A subprogram that parses the source code and tells us what actually does
-1. A library: The source code that aids writting source code.
-1. A tool: The source code that automates processes
+1. A set of conventions: Some rules the source code should meet.
+1. A set of libraries: The source code that aids writting source code.
+1. A set of tools: The source code that automates processes
 
-This three main objectives should be addressed independently. Think on the tool wanting to check that the library complies with the convention.
+This three main objectives should be addressed independently. Think on the tool
+wanting to check that the library complies with the convention.
 
 > think
 
