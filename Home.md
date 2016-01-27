@@ -27,11 +27,11 @@ suggests quickness. This attribute built the slogan:
 
 [mental attitude]: http://www.thefreedictionary.com/mental+attitude
 
-> iai helps the developer to get focus on working through attitude.
-
 That deep philosophical meaning explained above is not trivial. *iai* refers
 to a [mental attitude], a mental state involving beliefs and feelings and values
 and dispositions to act in certain ways.
+
+> iai helps the developer to get focus on working through attitude.
 
 The *iai attitude* is known as a personal belief on the following statement:
 
@@ -45,10 +45,9 @@ one's ability to improve oneself.
 Once the *iai attitude* is assumed, the tool will help on following the path
 of continual improvement by helping being methodical.
 
-Stablishing methodologies for determined tasks, and improving them continuously
-by judging the adecuacy of the results and its effectiveness, allows reaching
-good working practices. **Once methodologies are automated, they become a
-powerful tool to dramatically reduce the time to produce results**.
+Establishing work methods for determined tasks and continually improving them
+allows reaching good working practices. **Once methodologies are automated, they
+become a powerful tool to dramatically reduce the time to produce results**.
 
 ## The life cycle
 
