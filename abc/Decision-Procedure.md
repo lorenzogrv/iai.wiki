@@ -1,5 +1,9 @@
 # The decision procedure
 
+[concept]: https://github.com/laconbass/iai/wiki/Concept
+
+This *procedure* has one and only one goal: to put on practice the [concept].
+
 ## Taking decisions
 
 Apart from *philosophy and excuses* (see below), the process is simple:
