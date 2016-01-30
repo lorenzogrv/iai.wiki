@@ -3,6 +3,12 @@
 This is currently a roadmap of the project that may eventually be converted
 on a document to introduce the project to others.
 
+[the decision procedure]: https://github.com/laconbass/iai/wiki/Decision-Procedure
+
+> To know why things hereafter are as they are, see [the decision procedure].
+>
+> @laconbass, January 2016 
+
 ## Phase 1: Planning
 
 ### Design principles
