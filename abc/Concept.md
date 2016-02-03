@@ -1,6 +1,6 @@
 # The *iai* concept
 
-The deep roots of the whole project are described hereafter.
+The deep roots of the [whole project](Home) are described hereafter.
 
 ## Philosophy behind the *iai* term
 
