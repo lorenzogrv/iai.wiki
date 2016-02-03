@@ -2,6 +2,12 @@
 
 * * *
 
+- [The concept behind iai](Concept)
+- [How decisions are (and were) taken](Decision-Procedure)
+
+
+* * *
+
 [Life Cycle](Life-Cycle)
 - [Goals](Goals)
 - [Design Principles](Design-Principles)
