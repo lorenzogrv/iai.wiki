@@ -1,15 +1,22 @@
 # The life cycle
 
-This is currently a roadmap of the project that may eventually be converted
-on a document to introduce the project to others.
+This document describes the development life cycle of *iai*. It also sets a
+precedent of how *the applications iai produces* **could** be developed too.
 
 [the decision procedure]: https://github.com/laconbass/iai/wiki/Decision-Procedure
 
 > To know why things hereafter are as they are, see [the decision procedure].
 >
-> @laconbass, January 2016 
+> @laconbass, January 2016
 
-## Phase 1: Planning
+## Working with *the unknown*
+
+Each *big task* is considered a **stage**: _a point, period, or step in a
+process or development_. The *iai* development can jump from any *stage* to
+another at any point (working with the unknown - needs explanation) so the
+word "phase" is banned to avoid a sequential-like feel. 
+
+## Planning stage
 
 ### Design principles
 
@@ -53,18 +60,24 @@ There must be conventions on how documents and source code are written.
 
 - [HTML 5 + markdown](https://github.com/laconbass/iai/wiki/HTML5-markdown)
 
-## Phase 2: Development
 
-Not started yet. This will be done incrementally, following agile practices.
-
-### Architecture
+## Architecture stage
 
 Not started yet.
 
-### Design
+- System architecture
+- Information architecture
+
+## Design stage
 
 Not started yet.
 
-### Implementation
+- Graphics design (art)
+- UX design (interface)
 
-Not started yet.
+## Implementation stage
+
+Not started yet. 
+This will be done incrementally, following agile practices.
+
+> Calling it "implementation" seems to vague. 
